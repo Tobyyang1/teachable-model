@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webcam Image Classification using Teachable Machine and p5.js</title>
+
+  <!-- 較新版的 p5.js + ml5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/addons/p5.dom.min.js"></script>
+  <script src="https://unpkg.com/ml5@latest/dist/ml5.min.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <h1>Teachable Machine Demo</h1>
+  <p>
+    This demo classifies webcam images using a model trained with Google's Teachable Machine.
+    Try covering the camera — it should switch to "nighttime" prediction.
+  </p>
+
+  <!-- 引用 sketch.js -->
+  <script src="sketch.js"></script>
+</body>
+</html>
